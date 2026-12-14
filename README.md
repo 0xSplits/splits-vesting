@@ -1,8 +1,8 @@
 # splits-vesting
 
-Vesting contracts for the [Splits protocol](https://splits.org/protocol/).
+Vesting contracts for the [Splits protocol](https://github.com/0xSplits/protocol).
 
-[Docs](https://splits.org/protocol/docs/core/vesting)
+[Docs](https://github.com/0xSplits/protocol/blob/main/docs/vesting.md)
 
 Install [foundry](https://github.com/gakonst/foundry#installation), then run `forge install` and `make build` to compile the contracts. See package.json & makefile for the full list of commands/scripts
 
